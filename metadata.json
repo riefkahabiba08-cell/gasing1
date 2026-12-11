@@ -1,0 +1,6 @@
+{
+  "name": "GASING Ceria",
+  "description": "Aplikasi edukasi matematika interaktif Kelas 1 SD berbasis Metode GASING karya Prof. Yohanes Surya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
